@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kenny Studio | Photography & Visual Stories</title>
+  <meta name="description" content="Kenny Studio. Fotografía deportiva, eventos y producción audiovisual.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #101010;
+      color: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      padding: 28px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+    }
+    .logo { font-size: 22px; font-weight: 800; letter-spacing: 2px; }
+    nav a {
+      color: #ddd;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 13px;
+    }
+    .hero {
+      min-height: 75vh;
+      padding: 100px 7%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .eyebrow { color: #e65b38; letter-spacing: 4px; font-size: 12px; }
+    h1 {
+      font-size: clamp(55px, 10vw, 120px);
+      line-height: .95;
+      margin: 30px 0;
+      letter-spacing: -6px;
+    }
+    h1 span { color: #e65b38; }
+    .hero p { color: #aaa; max-width: 470px; line-height: 1.8; }
+    .work { padding: 70px 7%; border-top: 1px solid #333; }
+    h2 { font-size: 36px; margin-bottom: 20px; }
+    .work p { color: #aaa; line-height: 1.8; }
+    footer {
+      padding: 35px 7%;
+      color: #888;
+      border-top: 1px solid #333;
+      font-size: 12px;
+    }
+    @media(max-width:600px) {
+      nav a { margin-left: 8px; font-size: 11px; }
+      h1 { letter-spacing: -3px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">KENNY STUDIO.</div>
+    <nav>
+      <a href="#work">WORK</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">PHOTOGRAPHY · FILM · CREATIVE</div>
+      <h1>VISUAL<br><span>STORIES.</span></h1>
+      <p>
+        Capturing movement, emotion and the stories
+        behind every moment. Photography and
+        audiovisual production by Kenny Studio.
+      </p>
+    </section>
+
+    <section class="work" id="work">
+      <h2>Selected Work.</h2>
+      <p>
+        Sports photography · Events · Portraits ·
+        CrossFit · Audiovisual production.
+      </p>
+    </section>
+
+    <section class="work" id="contact">
+      <h2>Let's create.</h2>
+      <p>Contact Kenny Studio for your next project.</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 KENNY STUDIO. ALL RIGHTS RESERVED.
+  </footer>
+</body>
+</html>
